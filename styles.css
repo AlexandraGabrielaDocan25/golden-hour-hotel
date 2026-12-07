@@ -108,6 +108,20 @@ h1 {
   flex-shrink: 0;
 }
 
+@media (min-width: 992px) {
+  .hotel-amenities {
+    display: grid;
+    grid-template-columns: repeat(3, max-content);
+    justify-content: center;
+    column-gap: clamp(2rem, 5vw, 5rem);
+    margin-inline: auto;
+  }
+
+  .hotel-amenities > .hotel-amenity {
+    width: auto;
+    padding-inline: 0;
+  }
+}
 #rooms {
   scroll-margin-top: 6rem;
 }
